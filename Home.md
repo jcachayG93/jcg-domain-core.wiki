@@ -1,7 +1,23 @@
 # JCG-DOMAIN-CORE
 Abstracts complexity from a domain layer by decoupling the DomainEventHandlers and InvariantRuleHandlers into sepparate classes that are assembled into pipelines.
 
+The intention is to keep the domain layer clean and easy to understand by abstracting his complexity.
+
 ## Dependencies
 Net 6.0
+
+## Features
+### Domain Event Handlers Pipeline
+- You create Aggregate state updating handlers, one for each Domain Event type. 
+- This library will find them via reflection, and assemble them into a pipeline.
+- In the aggregate, you can apply a domain event to update the state.
+
+### Invariant Rule Handlers Pipeline
+- You create Aggregate state handlers that assert the Aggregate state, one for each Invariant rule.
+- This library will find them via reflection and assemble them into a pipeline.
+- In the aggregate, each time you update the state, the updated aggregate will pass thru this pipeline to assert the validity of it's state.
+### Aggregate base class
+- Maintains a version number that increments each time a domain event is applied.
+- Keels an array with all the Domain Events that were applied.
 
 
