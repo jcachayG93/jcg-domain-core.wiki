@@ -1,14 +1,14 @@
-# Domain Event Handlers
+## One Handler for each domain event
 You must create one handler for each Domain Event for each Aggregate type. 
 
-Handlers must:
+## Handlers must
 1. Be derived from DomainEventHandlerBase<TAggregate>
 2. Be a non-abstract, non-generic class
 3. Have a parameterless constructor.
 
 In addition, handlers must be **stateless** as there is always only one instance of a handler, it will be used to update all instances of the aggregate in the system, and this may happen in parallel.
 
-**Example**
+## Examples
 
 The following example initializes a customer aggregate by setting it's Id and Name property values.
 ```
