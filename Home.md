@@ -1,4 +1,4 @@
-# JCG-DOMAIN-CORE
+## About
 Abstracts complexity from a domain layer by decoupling the DomainEventHandlers and InvariantRuleHandlers into sepparate classes that are assembled into pipelines.
 
 The intention is to keep the domain layer clean and easy to understand by abstracting his complexity.
