@@ -3,7 +3,7 @@ A library that abstracts some complexity from the domain layer, so the client co
 
 It achieves this by decoupling the domain aggregate from the code that mutates its state and assert invariant rules.
 
-Each **domain event** and **invariant rule** has a handler. The library uses reflection to find this handlers and create **pipelines** (chain of responsibility gof pattern)
+Each **domain event** and **invariant rule** has a handler. The library uses reflection to find these handlers and create **pipelines** (chain of responsibility gof pattern)
 ## Dependencies
 Net 6.0
 
