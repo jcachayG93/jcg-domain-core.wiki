@@ -11,7 +11,7 @@ Net 6.0
 ### Domain Event Handlers Pipeline
 - You create Aggregate state updating handlers, one for each Domain Event type. 
 - This library will find them via reflection, and assemble them into a pipeline.
-- In the aggregate, you can apply a domain event to update the state.
+- In the aggregate code, you can apply a domain event to update the state.
 
 ### Invariant Rule Handlers Pipeline
 - You create Aggregate state handlers that assert the Aggregate state, one for each Invariant rule.
